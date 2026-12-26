@@ -1,6 +1,6 @@
 # Hi, I'm Suryakant Lad 👋
 
-💻 Software Engineer with 3+ years of experience building scalable web applications.  
+💻 Software Engineer with 4+ years of experience building scalable web applications.  
 🚀 Currently focused on becoming a **Senior MERN Stack Engineer**.  
 🧠 Strong in frontend architecture, now deepening backend, system design, and scalability.
 
